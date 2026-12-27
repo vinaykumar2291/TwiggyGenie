@@ -1,0 +1,30 @@
+Build the complete **Twiggy Genie** project directly inside the current folder.
+
+
+
+Project structure:
+
+- `backend/` — Node.js, TypeScript, Express, Prisma, database, authentication and APIs.
+- `frontend/` — Next.js, React, TypeScript and Tailwind CSS.
+
+Requirements:
+
+1. Build a fully functional AI-powered food ordering application similar to Swiggy and Zomato, with a modern, responsive interface.
+2. Implement the actual MCP server using the official TypeScript MCP SDK and Streamable HTTP transport.
+3. Implement these MCP tools: `search_restaurants`, `get_menu`, `add_to_cart`, `view_cart`, `preview_order`, `place_order`, `track_order`, and `cancel_order`.
+4. Implement bearer-token authentication and `POST /api/eval/token`.
+5. Load the supplied restaurant, dish and intent datasets if available. Preserve their original IDs and data.
+6. Enforce dietary restrictions, allergens, budget limits, restaurant opening hours and explicit order confirmation on the backend.
+7. Make order previews secure, short-lived, single-use and tied to the authenticated user and cart snapshot. Revalidate before placing an order.
+8. Build a polished food-ordering frontend with restaurant discovery, search, filters, menus, cart, checkout, order tracking and an AI chat interface.
+9. Connect the frontend to real backend APIs. Do not use fake buttons or pretend that orders are placed.
+10. Include environment examples, database migrations, seed scripts, setup instructions and meaningful tests.
+
+IMPORTANT:
+
+- Inspect the current folder before starting.
+- Create actual source files, not just an HTML artifact or design mockup.
+- Work inside the existing `backend` and `frontend` directories.
+- Do not overwrite existing user files.
+- Do not claim a feature works until it has been implemented and tested.
+- Finish by listing created files, setup commands, implemented features and any remaining issues. how to pastwe

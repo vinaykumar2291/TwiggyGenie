@@ -1,0 +1,9 @@
+{
+  "name": "twiggy-genie-mcp-server",
+  "version": "1.0.0",
+  "description": "Standalone entrypoint for the official Twiggy Genie MCP Streamable HTTP server",
+  "scripts": {
+    "dev": "tsx ../backend/src/mcp/standalone.ts",
+    "start": "node ../backend/dist/mcp/standalone.js"
+  }
+}
